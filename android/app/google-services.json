@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "620787425203",
+    "project_id": "app-caffe-3f269",
+    "storage_bucket": "app-caffe-3f269.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620787425203:android:77f8968a10d2dccddf35c6",
+        "android_client_info": {
+          "package_name": "com.example.app_caffe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgx87JAf05D233oGG0ZOzL6tIPo7KDpxY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
